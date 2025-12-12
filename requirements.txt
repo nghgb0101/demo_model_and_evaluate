@@ -1,0 +1,16 @@
+# --- KHO CHỨA PYTORCH CHO CUDA (QUAN TRỌNG) ---
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# --- CORE AI ENGINE ---
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+
+# --- HUGGING FACE & GPTQ ---
+transformers>=4.43.3
+accelerate>=0.32.0
+optimum>=1.21.0
+auto-gptq>=0.7.1
+
+# --- UTILITIES ---
+tqdm
